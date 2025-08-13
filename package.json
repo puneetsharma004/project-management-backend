@@ -1,0 +1,23 @@
+{
+  "name": "project_management_backend",
+  "version": "1.0.0",
+  "description": "This Project is from Hitesh sir course on udemy and this will help me build my concets of backend.",
+  "license": "ISC",
+  "author": "Puneet",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.17.1"
+  }
+}
